@@ -4,31 +4,251 @@
     <meta charset="utf-8" />
     <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#2e7d32" />
     <meta
       name="description"
-      content="Web site created using create-react-app"
+      content="Green Leaf - Premium Dry Fruits, Nuts, and Healthy Snacks. Best quality dry fruits and nuts delivered to your doorstep."
     />
+    <meta name="keywords" content="dry fruits, nuts, healthy snacks, premium nuts, buy dry fruits online, green leaf, healthy food" />
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
-
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="%PUBLIC_URL%/theme.css" />
+    
+    <title>Green Leaf - Premium Dry Fruits & Nuts</title>
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Header Section -->
+      <header class="header">
+        <div class="navbar">
+          <a href="/" class="logo">Green Leaf</a>
+          
+          <nav>
+            <ul class="nav-links">
+              <li><a href="/" class="active">Home</a></li>
+              <li><a href="/about">About Us</a></li>
+              <li class="dropdown">
+                <a href="/shop">Shop <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-menu">
+                  <a href="/shop">All Products</a>
+                  <a href="/product-category/berries">Berries & Mix</a>
+                  <a href="/product-category/dates">Dates</a>
+                  <div class="dropdown-submenu">
+                    <a href="/product-category/nuts">Nuts <i class="fas fa-chevron-right"></i></a>
+                    <div class="dropdown-menu">
+                      <a href="/product-category/nuts/all">All Nuts</a>
+                      <a href="/product-category/nuts/gold">Gold</a>
+                      <a href="/product-category/nuts/silver">Silver</a>
+                    </div>
+                  </div>
+                  <a href="/product-category/spices">Spices</a>
+                  <a href="/product-category/hampers">Hampers</a>
+                  <a href="/product-category/seeds">Seeds</a>
+                </div>
+              </li>
+              <li><a href="/recipes">Recipes</a></li>
+              <li><a href="/contact">Contact</a></li>
+            </ul>
+          </nav>
+          
+          <div class="nav-actions">
+            <a href="/search" class="nav-icon"><i class="fas fa-search"></i></a>
+            <a href="/account" class="nav-icon"><i class="far fa-user"></i></a>
+            <a href="/cart" class="nav-icon cart-icon">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count">0</span>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Hero Section -->
+        <section class="hero">
+          <div class="container">
+            <h1 class="fade-in">Premium Quality Dry Fruits & Nuts</h1>
+            <p class="fade-in" style="animation-delay: 0.2s">Experience the finest selection of dry fruits, nuts, and healthy snacks delivered to your doorstep.</p>
+            <a href="/shop" class="btn btn-primary fade-in" style="animation-delay: 0.4s">Shop Now</a>
+          </div>
+        </section>
+
+        <!-- Featured Categories -->
+        <section class="section">
+          <div class="container">
+            <h2 class="section-title text-center">Our Collection</h2>
+            <p class="section-subtitle text-center">Discover our premium selection of healthy and delicious products</p>
+            
+            <div class="categories-grid">
+              <a href="/product-category/nuts" class="category-card">
+                <div class="category-image" style="background-image: url('/images/categories/nuts.jpg')"></div>
+                <h3>Nuts</h3>
+              </a>
+              <a href="/product-category/dates" class="category-card">
+                <div class="category-image" style="background-image: url('/images/categories/dates.jpg')"></div>
+                <h3>Dates</h3>
+              </a>
+              <a href="/product-category/berries" class="category-card">
+                <div class="category-image" style="background-image: url('/images/categories/berries.jpg')"></div>
+                <h3>Berries</h3>
+              </a>
+              <a href="/product-category/spices" class="category-card">
+                <div class="category-image" style="background-image: url('/images/categories/spices.jpg')"></div>
+                <h3>Spices</h3>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="section bg-light">
+          <div class="container">
+            <h2 class="section-title text-center">Featured Products</h2>
+            <p class="section-subtitle text-center">Our most popular and premium quality products</p>
+            
+            <div class="products-grid">
+              <!-- Product cards will be dynamically loaded here -->
+            </div>
+            
+            <div class="text-center mt-4">
+              <a href="/shop" class="btn btn-secondary">View All Products</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section">
+          <div class="container">
+            <div class="about-grid">
+              <div class="about-content">
+                <h2>About Green Leaf</h2>
+                <p>At Green Leaf, we are passionate about providing the highest quality dry fruits, nuts, and healthy snacks. Our commitment to excellence ensures that every product meets our strict quality standards.</p>
+                <p>We source our products from the finest orchards around the world to bring you the best nature has to offer.</p>
+                <a href="/about" class="btn btn-primary">Learn More</a>
+              </div>
+              <div class="about-image">
+                <img src="/images/about.jpg" alt="About Green Leaf" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section bg-light">
+          <div class="container">
+            <h2 class="section-title text-center">What Our Customers Say</h2>
+            <div class="testimonials">
+              <div class="testimonial">
+                <div class="testimonial-content">
+                  <p>"The quality of the nuts is exceptional! I've been a loyal customer for over a year now and I'm always impressed."</p>
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar">
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div class="author-info">
+                    <h4>Priya Sharma</h4>
+                    <div class="rating">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- More testimonials can be added here -->
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>About Green Leaf</h3>
+            <p>We provide premium quality dry fruits, nuts, and healthy snacks with a commitment to quality and customer satisfaction.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+            </div>
+          </div>
+          
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="/about">About Us</a></li>
+              <li><a href="/shop">Shop</a></li>
+              <li><a href="/recipes">Recipes</a></li>
+              <li><a href="/blog">Blog</a></li>
+              <li><a href="/contact">Contact Us</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-section">
+            <h3>Customer Service</h3>
+            <ul class="footer-links">
+              <li><a href="/shipping-policy">Shipping Policy</a></li>
+              <li><a href="/return-policy">Return Policy</a></li>
+              <li><a href="/privacy-policy">Privacy Policy</a></li>
+              <li><a href="/terms-conditions">Terms & Conditions</a></li>
+              <li><a href="/faq">FAQs</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-section">
+            <h3>Contact Us</h3>
+            <ul class="contact-info">
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Shop No. 411, Market Yard, Gultekdi, Pune - 411037, Maharashtra, India</span>
+              </li>
+              <li>
+                <i class="fas fa-phone-alt"></i>
+                <a href="tel:+919823731668">+91 98237 31668</a>
+              </li>
+              <li>
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:info@greenleafco.in">info@greenleafco.in</a>
+              </li>
+              <li>
+                <i class="fas fa-clock"></i>
+                <span>Mon-Sat: 10:00 AM - 8:00 PM</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <div class="container">
+            <p>&copy; 2024 Green Leaf. All Rights Reserved.</p>
+            <div class="payment-methods">
+              <i class="fab fa-cc-visa"></i>
+              <i class="fab fa-cc-mastercard"></i>
+              <i class="fab fa-cc-paypal"></i>
+              <i class="fab fa-google-pay"></i>
+              <i class="fab fa-cc-apple-pay"></i>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
     <!--
       This HTML file is a template.
       If you open it directly in the browser, you will see an empty page.
