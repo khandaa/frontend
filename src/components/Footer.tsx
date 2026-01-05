@@ -13,7 +13,7 @@ const Footer = () => {
               <div className="w-8 h-8 bg-primary-500 rounded-full flex items-center justify-center">
                 <span className="text-white font-bold text-sm">A</span>
               </div>
-              <span className="text-xl font-bold">Avahi Dryfruits</span>
+              <span className="text-xl font-bold">shree Dryfruits</span>
             </div>
             <p className="text-gray-400 mb-4">
               Premium quality dryfruits sourced from the best farms around the world. 
@@ -64,7 +64,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-primary-400" />
-                <span className="text-gray-400">info@avahidryfruits.com</span>
+                <span className="text-gray-400">info@shreedryfruits.com</span>
               </div>
               <div className="flex items-center space-x-3">
                 <MapPin className="w-5 h-5 text-primary-400" />
@@ -77,7 +77,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-gray-800 mt-8 pt-8 text-center">
           <p className="text-gray-400">
-            © 2024 Avahi Dryfruits. All rights reserved. | 
+            © 2024 shree Dryfruits. All rights reserved. | 
             <Link to="/privacy" className="hover:text-primary-400 transition ml-1">Privacy Policy</Link> | 
             <Link to="/terms" className="hover:text-primary-400 transition ml-1">Terms & Conditions</Link>
           </p>

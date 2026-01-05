@@ -16,7 +16,7 @@ const Header = () => {
             <div className="w-8 h-8 bg-primary-500 rounded-full flex items-center justify-center">
               <span className="text-white font-bold text-sm">A</span>
             </div>
-            <span className="text-xl font-bold text-gray-800">Avahi Dryfruits</span>
+            <span className="text-xl font-bold text-gray-800">shree Dryfruits</span>
           </Link>
 
           {/* Desktop Navigation */}

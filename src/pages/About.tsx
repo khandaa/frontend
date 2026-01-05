@@ -8,7 +8,7 @@ const About = () => {
       {/* Hero Section */}
       <div className="bg-gradient-to-r from-amber-600 to-orange-600 text-white py-20">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="text-5xl font-bold mb-6">About Avahi Dryfruits</h1>
+          <h1 className="text-5xl font-bold mb-6">About shree Dryfruits</h1>
           <p className="text-xl max-w-3xl mx-auto opacity-90">
             Bringing nature's finest treasures to your doorstep since our inception.
             Quality, authenticity, and customer satisfaction are at the heart of everything we do.
@@ -23,7 +23,7 @@ const About = () => {
             <div>
               <h2 className="text-4xl font-bold text-gray-900 mb-6">Our Story</h2>
               <p className="text-gray-700 text-lg mb-4 leading-relaxed">
-                Avahi Dryfruits was founded with a simple mission: to provide premium quality
+                shree Dryfruits was founded with a simple mission: to provide premium quality
                 dryfruits and nuts sourced directly from the best farms around the world. We
                 believe that everyone deserves access to healthy, natural, and delicious products.
               </p>
@@ -96,7 +96,7 @@ const About = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">Why Choose Us</h2>
-            <p className="text-xl text-gray-600">The Avahi Dryfruits advantage</p>
+            <p className="text-xl text-gray-600">The shree Dryfruits advantage</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="flex gap-4">

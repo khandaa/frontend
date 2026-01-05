@@ -113,8 +113,8 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">Email</h3>
-                    <p className="text-gray-600">info@avahidryfruits.com</p>
-                    <p className="text-gray-600">support@avahidryfruits.com</p>
+                    <p className="text-gray-600">info@shreedryfruits.com</p>
+                    <p className="text-gray-600">support@shreedryfruits.com</p>
                   </div>
                 </div>
 
@@ -312,7 +312,7 @@ const Contact = () => {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Avahi Dryfruits Location"
+                title="shree Dryfruits Location"
               ></iframe>
             </div>
           </div>
